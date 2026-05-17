@@ -1,0 +1,59 @@
+.container {
+  width: 100%;
+}
+
+.convertButton, .downloadButton {
+  width: 100%;
+  padding: 1rem;
+  border-radius: var(--radius-lg);
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.convertButton {
+  background-color: var(--accent);
+  color: white;
+}
+
+.convertButton:hover {
+  background-color: var(--accent-hover);
+}
+
+.convertButton:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.actionGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.downloadButton {
+  background-color: var(--success);
+  color: white;
+}
+
+.downloadButton:hover {
+  filter: brightness(0.9);
+}
+
+.resetButton {
+  background: none;
+  border: 1px solid var(--border);
+  padding: 0.75rem;
+  border-radius: var(--radius-lg);
+  color: var(--text-secondary);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.resetButton:hover {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+}
